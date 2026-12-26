@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using ExamSystemAPI.Models;
 using ExamSystemAPI.DTOs;
@@ -40,7 +41,12 @@ namespace ExamSystemAPI.Controllers
                     student.StudentId,
                     student.Fname,
                     student.Lname,
-                    student.Email
+                    student.Email,
+                    student.Address,
+                    student.Phone,
+                    student.Birthdate,
+                    student.BranchId,
+                    student.DepartmentId
                 }
             });
         }
@@ -69,10 +75,11 @@ namespace ExamSystemAPI.Controllers
                     instructor.InstructorId,
                     instructor.Fname,
                     instructor.Lname,
-                    instructor.Email
+                    instructor.Email,
+                    instructor.Phone,
+                    instructor.Salary,
                 }
             });
         }
-
     }
 }
